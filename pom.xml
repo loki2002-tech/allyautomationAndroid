@@ -3,17 +3,43 @@
   <groupId>AllyAndroidAutomation</groupId>
   <artifactId>AllyAndroidAutomation</artifactId>
   <version>0.0.1-SNAPSHOT</version>
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>4.8.3</version>
+        </dependency>
+    </dependencies>
+</dependencyManagement>
 <dependencies>
+
+    <!-- Appium (ONLY ONCE with exclusions) -->
     <dependency>
         <groupId>io.appium</groupId>
         <artifactId>java-client</artifactId>
         <version>8.5.1</version>
+        <exclusions>
+            <exclusion>
+                <groupId>org.seleniumhq.selenium</groupId>
+                <artifactId>selenium-api</artifactId>
+            </exclusion>
+            <exclusion>
+                <groupId>org.seleniumhq.selenium</groupId>
+                <artifactId>selenium-remote-driver</artifactId>
+            </exclusion>
+            <exclusion>
+                <groupId>org.seleniumhq.selenium</groupId>
+                <artifactId>selenium-support</artifactId>
+            </exclusion>
+        </exclusions>
     </dependency>
 
+    <!-- Selenium -->
     <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
         <artifactId>selenium-java</artifactId>
-        <version>4.11.0</version>
     </dependency>
+
 </dependencies>
 </project>

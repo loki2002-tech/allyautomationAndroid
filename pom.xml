@@ -3,7 +3,7 @@
   <groupId>AllyAndroidAutomation</groupId>
   <artifactId>AllyAndroidAutomation</artifactId>
   <version>0.0.1-SNAPSHOT</version>
-   <dependencies>
+<dependencies>
     <dependency>
         <groupId>io.appium</groupId>
         <artifactId>java-client</artifactId>
@@ -13,7 +13,7 @@
     <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
         <artifactId>selenium-java</artifactId>
-        <version>4.10.0</version>
+        <version>4.11.0</version>
     </dependency>
 </dependencies>
 </project>
